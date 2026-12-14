@@ -1,0 +1,3 @@
+<h1 style="color: #AC32E4;"><%= message || "An unexpected error occurred." %></h1>
+<h2 style="color: #7918F2;"><%= error && error.status ? error.status : "500 (Internal Server Error)" %></h2>
+<pre style="color: white; background: #1a1a1a; padding: 15px; border-radius: 5px;"><%= error.stack || "No stack trace available." %></pre>
