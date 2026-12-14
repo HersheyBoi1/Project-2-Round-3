@@ -17,6 +17,6 @@
     "nodemon": "^3.1.9",
 
     "mongoose": "^6.3.0",
-    "google-genai": "^3.9.0"
+    "@google/genai": "^3.9.0"
   }
 }
